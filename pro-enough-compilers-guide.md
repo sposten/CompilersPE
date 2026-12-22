@@ -20,6 +20,8 @@ Many people's first contact with this subject is a famous textbook with a dragon
 
 ## Part 1: The Big Picture
 
+<style>p:has(> img) { break-after: avoid; page-break-after: avoid; }</style>
+
 ### 1. Why Learn Compilers? (And the 90-Second History Lesson)
 
 #### Why You'll Actually Use It
