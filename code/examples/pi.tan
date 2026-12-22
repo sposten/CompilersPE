@@ -1,0 +1,8 @@
+# The Leibniz series: slow to converge, good exercise for floats.
+var total = 0.0;
+var sign = 1.0;
+each k in 0..300000 {
+    total = total + sign / (2 * k + 1) as float;
+    sign = -sign;
+}
+show "pi is about", 4.0 * total;

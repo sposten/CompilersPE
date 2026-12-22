@@ -1,0 +1,23 @@
+# hello.tan: a quick tour
+fun gcd(a: int, b: int) -> int {
+    var x = a;
+    var y = b;
+    while y != 0 {
+        let r = x % y;
+        x = y;
+        y = r;
+    }
+    give x;
+}
+
+fun square(n: int) -> int { give n * n; }
+
+show "hello from Tansy";
+show "gcd:", gcd(1071, 462);
+show "piped:", 1071 |> gcd(462) |> square;
+
+each i in 1..4 {
+    show i, i ** 2, i as float / 2.0;
+}
+let big = 9223372036854775807;
+show "wraps:", big + 1;

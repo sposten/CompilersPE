@@ -1,0 +1,15 @@
+# Count primes by trial division.
+fun is_prime(n: int) -> bool {
+    if n < 2 { give false; }
+    var d = 2;
+    while d * d <= n {
+        if n % d == 0 { give false; }
+        d = d + 1;
+    }
+    give true;
+}
+var count = 0;
+each n in 0..20000 {
+    if is_prime(n) { count = count + 1; }
+}
+show count, "primes below 20000";

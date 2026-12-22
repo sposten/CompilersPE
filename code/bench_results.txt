@@ -1,0 +1,6 @@
+program    interpreter   native -O0    opt + -O0    opt + -O2   compile
+collatz     8402.28 ms     11.66 ms     11.34 ms      4.00 ms     90 ms
+fib         6146.54 ms      2.38 ms      2.53 ms      1.83 ms     63 ms
+primes      7131.06 ms      3.35 ms      3.17 ms      2.38 ms     63 ms
+pi          6659.58 ms     10.19 ms      6.82 ms      2.48 ms     63 ms
+(process start-up, already subtracted: 2.07 ms)

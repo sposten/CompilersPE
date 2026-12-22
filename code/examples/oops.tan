@@ -1,0 +1,7 @@
+fun half(n: int) -> float {
+    give n / 2.0;
+}
+
+let width = 10;
+width = 12;
+show half(widht);

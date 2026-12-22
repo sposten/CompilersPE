@@ -1,0 +1,21 @@
+# Which start below the limit takes the most steps to reach 1?
+fun steps(start: int) -> int {
+    var n = start;
+    var count = 0;
+    while n != 1 {
+        n = when n % 2 == 0 then n / 2 else 3 * n + 1;
+        count = count + 1;
+    }
+    give count;
+}
+
+var best = 1;
+var most = 0;
+each start in 1..30000 {
+    let count = steps(start);
+    if count > most {
+        most = count;
+        best = start;
+    }
+}
+show "longest chain below 30000 starts at", best, "with", most, "steps";

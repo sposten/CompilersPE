@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[oc]
+.DS_Store
+# build outputs of the code examples
+code/bison_calc/calc
+code/bison_calc/calc.tab.*
+code/bison_calc/lex.yy.c
+code/examples/*
+!code/examples/*.tan

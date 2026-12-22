@@ -1,0 +1,12 @@
+fun area(w: int, h: int) -> int {
+    let border = 2 * 3;
+    let debug = false;
+    if debug {
+        show "w is", w;
+    }
+    let inner = (w - border) * (h - border);
+    let again = (w - border) * (h - border);
+    give (inner + again) / 2;
+}
+
+show area(20, 10);
